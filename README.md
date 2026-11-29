@@ -2,12 +2,14 @@
 
 [Play the public game](https://chines-game.github.io/mandarin-quest/)
 
-Level Zero and Lessons 1–7 are open from the start. Jump directly to [Lesson 4](https://chines-game.github.io/mandarin-quest/#lesson-4), [Lesson 6](https://chines-game.github.io/mandarin-quest/#lesson-6), or [Lesson 7](https://chines-game.github.io/mandarin-quest/#lesson-7).
+Level Zero and Lessons 1–7 are open from the start. The game includes Mandarin vocabulary, Pinyin, audio, handwriting and interactive exercises.
 
-Each lesson includes source-based vocabulary, pronunciation, grammar, conversations, worksheet exercises, a checkpoint, and source coverage. Chinese connects to Pinyin, English and included audio. Exercises use answer buttons with explanations; long sets are divided into short rounds. Lesson 6 covers shopping and prices; Lesson 7 covers campus places and directions.
+- [Hanzi writing](https://chines-game.github.io/mandarin-quest/#writing) has Next character and Next word buttons above the model and below the practice grid. Both keep the selected practice mode.
+- [Lesson 7](https://chines-game.github.io/mandarin-quest/#lesson-7) includes the two classroom slide decks, original campus conversations, the teacher’s worksheet and the extended campus passages. Open Exercises for Pinyin, dialogue completion, sentence order and fill-in practice.
+- [Lesson 6](https://chines-game.github.io/mandarin-quest/#lesson-6) covers shopping and prices. The ten mock papers in Exam arena cover Lessons 1–5.
 
-The game includes 454 vocabulary entries, 1,443 audio clips and 268 characters with stroke-order animation, guided tracing and recall. Ten mock exam papers remain scoped to Lessons 1–5; new Lesson 6–7 exercises are inside their lesson rooms.
+The game has 509 vocabulary entries, 1653 audio clips and guided stroke order for 319 characters. Source coverage in each lesson identifies the classroom materials and practice adaptations.
 
-Open the link in Safari on iPhone. Allow the initial audio files to load. Progress is stored in the browser at this address; use My progress → Export progress for a backup before changing browsers or devices. Existing progress is preserved. Hosted reopening without a connection is not guaranteed; a separate standalone HTML build contains all assets for offline study.
+Open the link in Safari on iPhone. Progress is stored in the browser at this address. Use My progress → Export progress for a backup. The separate standalone HTML contains all assets for offline study.
 
-Source exercises are adapted to multiple-choice practice, with original versus added material identified in each lesson. Speaking and writing require separate practice; checkpoint stars measure performance on answer choices. Audio combines supplied recordings with synthesized Mandarin. Software and stroke-data license notices are included inside My progress → Sources and course coverage.
+Software and stroke-data notices are included in My progress → Sources and course coverage.
