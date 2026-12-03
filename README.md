@@ -2,14 +2,13 @@
 
 [Play the public game](https://chines-game.github.io/mandarin-quest/)
 
-Level Zero and Lessons 1–7 are open from the start. The game includes Mandarin vocabulary, Pinyin, audio, handwriting and interactive exercises.
+Level Zero and Lessons 1–8 can be opened in any order. The lesson rooms include vocabulary, Pinyin, Mandarin audio, patterns, conversations, writing and interactive practice.
 
-- [Hanzi writing](https://chines-game.github.io/mandarin-quest/#writing) has Next character and Next word buttons above the model and below the practice grid. Both keep the selected practice mode.
-- [Lesson 7](https://chines-game.github.io/mandarin-quest/#lesson-7) includes the two classroom slide decks, original campus conversations, the teacher’s worksheet and the extended campus passages. Open Exercises for Pinyin, dialogue completion, sentence order and fill-in practice.
-- [Lesson 6](https://chines-game.github.io/mandarin-quest/#lesson-6) covers shopping and prices. The ten mock papers in Exam arena cover Lessons 1–5.
+- [Lesson 8](https://chines-game.github.io/mandarin-quest/#lesson-8) covers dates, weekdays, birthdays, plans and invitations. It includes 79 exercise questions and all 24 characters from the supplied tracing sheet, in source order.
+- [Lesson 7](https://chines-game.github.io/mandarin-quest/#lesson-7) includes the third classroom text, a campus-life reading, and 23 additional exercise questions.
+- In Words, picture hints illustrate selected vocabulary such as birthdays, exams, graduation and meals. The pictures can be hidden during recall. Open the word meaning to hear a short example where available.
+- [Hanzi writing](https://chines-game.github.io/mandarin-quest/#writing) has animated stroke order, tracing and recall. Next character and Next word keep the current writing mode.
 
-The game has 509 vocabulary entries, 1653 audio clips and guided stroke order for 319 characters. Source coverage in each lesson identifies the classroom materials and practice adaptations.
+The game has 605 vocabulary entries, 1951 audio clips and stroke practice for 360 characters. Source coverage in each room identifies classroom materials and adapted exercises.
 
-Open the link in Safari on iPhone. Progress is stored in the browser at this address. Use My progress → Export progress for a backup. The separate standalone HTML contains all assets for offline study.
-
-Software and stroke-data notices are included in My progress → Sources and course coverage.
+Open the game in Safari on iPhone. Progress is saved in the current browser. The ten mock papers in Exam arena cover Lessons 1–5. The newer rooms have their own Exercises sections.
